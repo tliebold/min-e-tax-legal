@@ -14,8 +14,13 @@ Das Hauptrepo ist für Releases vorbereitet, die den Windows-Installer hierher s
 
 ## Rechtstexte
 
-Datenschutzerklärung und Anbieterkennzeichnung sind noch in Arbeit. AGB werden bei Bedarf ergänzt.
+Die Dateien in [legal/](legal/) sind Arbeitsentwürfe und Prüfpunkte, keine freigegebenen Rechtstexte:
 
-Für die Rechtstexte fehlen noch der vollständige Name, eine ladungsfähige Anschrift und die Kontakt-E-Mail des rechtlichen Anbieters. Die Anschrift ist öffentlich sichtbar; ein Postfach allein reicht dafür nicht.
+- [Impressum – Entwurf](legal/impressum-entwurf.md)
+- [Datenschutzerklärung – Entwurf](legal/datenschutz-entwurf.md)
+- [AGB – Entwurf und Prüfpunkte](legal/agb-entwurf-pruefpunkte.md)
+- [Steuerlicher Hinweis – Entwurf](legal/steuerlicher-hinweis.md)
+
+Für die endgültige Anbieterkennzeichnung fehlen der vollständige Name, eine ladungsfähige Anschrift und die Kontakt-E-Mail des rechtlichen Anbieters. Die Anschrift ist öffentlich sichtbar; ein Postfach allein reicht dafür.
 
 **Dieses Repository ist noch nicht bereit, als Rechtstext-URL in einem Store eingetragen zu werden.**
