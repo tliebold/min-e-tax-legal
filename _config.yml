@@ -1,0 +1,11 @@
+title: Min E Tax
+description: Nutzerdokumentation, Downloads und Rechtstexte
+url: https://tliebold.github.io
+baseurl: /min-e-tax-legal
+theme: minima
+lang: de
+header_pages:
+  - benutzung.md
+  - datenschutz.md
+  - impressum.md
+  - agb.md
