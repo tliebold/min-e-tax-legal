@@ -2,6 +2,16 @@
 
 Dieses öffentliche Repository bündelt Informationen und Downloads zu Min E Tax. Die App selbst benötigt keinen von uns betriebenen Server.
 
+## GitHub Pages
+
+Die statische Jekyll-Seite liegt im Stammverzeichnis und ist vorbereitet. Zum Veröffentlichen in GitHub **Settings → Pages → Build and deployment** auswählen:
+
+- **Source:** Deploy from a branch
+- **Branch:** `main`
+- **Folder:** `/(root)`
+
+Nach dem Speichern veröffentlicht GitHub die Seite unter [tliebold.github.io/min-e-tax-legal](https://tliebold.github.io/min-e-tax-legal/). Die Seite ist erst nach Aktivierung und erfolgreichem Deployment erreichbar. Die Rechtstexte dort sind vorerst Entwürfe und dürfen noch nicht als fertige Store-Datenschutzerklärung verwendet werden.
+
 ## Nutzerdokumentation
 
 - [Kurzanleitung für Windows](docs/bedienungsanleitung.md)
