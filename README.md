@@ -1,21 +1,23 @@
-# Min E Tax – öffentliche Informationen
+# Min E Tax – Downloads, Dokumentation und Rechtstexte
 
-Dieses Repository bündelt die öffentlichen Informationen und Veröffentlichungen zu Min E Tax. Es ist für statische GitHub-Pages-Inhalte vorgesehen; die App selbst soll ohne eigene Server-Infrastruktur funktionieren.
+Dieses öffentliche Repository bündelt Informationen und Downloads zu Min E Tax. Die App selbst benötigt keinen von uns betriebenen Server.
 
-## Geplante Inhalte
+## Nutzerdokumentation
 
-- Rechtstexte: Datenschutzerklärung und Anbieterkennzeichnung; AGB, falls für das Vertriebsmodell erforderlich
-- Nutzerdokumentation aus dem Hauptprojekt
-- Versionshinweise und Downloads zu veröffentlichten Releases
+- [Kurzanleitung für Windows](docs/bedienungsanleitung.md)
 
-Das Hauptprojekt mit Quellcode und Entwicklungsdokumentation liegt weiterhin in [tliebold/min-e-tax](https://github.com/tliebold/min-e-tax). Veröffentlichte Dokumentation und ausgewählte Release-Dateien sollen hier für Nutzer gebündelt bereitgestellt werden.
+## Downloads
 
-## Vor öffentlicher Veröffentlichung zu klären
+Windows-Installer und Versionshinweise werden im Tab [Releases](https://github.com/tliebold/min-e-tax-legal/releases) veröffentlicht. Das Hauptprojekt und sein Quellcode liegen in [tliebold/min-e-tax](https://github.com/tliebold/min-e-tax).
+
+## Rechtstexte
+
+Datenschutzerklärung und Anbieterkennzeichnung sind noch in Arbeit. AGB werden bei Bedarf ergänzt.
+
+Vor der Veröffentlichung der Rechtstexte fehlen noch:
 
 - Vollständiger Name und ladungsfähige Anschrift des rechtlichen Anbieters
-- Kontaktadresse für Datenschutz- und sonstige Anfragen
-- Welche Daten die Android-App lokal speichert und ob sie Daten an Dritte übermittelt
-- Welche Nutzerhandbücher und Release-Dateien verteilt werden sollen
+- Kontakt-E-Mail-Adresse für Datenschutz- und sonstige Anfragen
 - Angaben zu Verkauf, Preis und Widerruf, soweit für die Rechtstexte erforderlich
 
-**Die Rechtstexte und Release-Verteilung sind noch nicht eingerichtet. Dieses Repository ist noch nicht bereit, als Rechtstext- oder Download-URL in Google Play eingetragen zu werden.**
+**Dieses Repository ist noch nicht bereit, als Rechtstext-URL in einem Store eingetragen zu werden.**
